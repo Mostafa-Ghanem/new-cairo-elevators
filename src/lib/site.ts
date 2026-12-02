@@ -46,7 +46,7 @@ export function structuredData(slug: string, title: string, description: string)
       hasMap: MAP_URL,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '3F35+8J8',
+        streetAddress: 'عمارة 23 ب، التقسيم الجنوبي، محور السادات، التجمع الأول',
         addressLocality: 'قسم أول القاهرة الجديدة',
         addressRegion: 'محافظة القاهرة',
         postalCode: '4734250',
