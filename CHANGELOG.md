@@ -2,6 +2,16 @@
 
 كل تعديل فعلي على المشروع يجب توثيقه هنا في نفس الـcommit.
 
+## 2026-12-02 — og:image 404 on the gearless page + clearer alt text
+
+بعد موافقة صاحب الشركة (واتساب 2 ديسمبر): صفحة `/gearless-elevator` كانت بتشاور على `og.jpg` مش موجود (404) وبالتالي مفيش صورة مشاركة.
+
+### Added
+- `public/assets/images/products/gearless-elevator/og.jpg` (1200×630) مقصوصة من `gallery-05.webp`.
+
+### Changed
+- `src/components/SiteHeader.astro` و`src/pages/index.astro`: alt لصورة الجيرلس بقى «مصعد جيرلس بكابينة رخام وإطار ذهبي» بدل «مصعد جيرلس». باقي الصور كان عليها alt، واللوجو في الهيدر والفوتر decorative (alt فاضي) لأن اسم الشركة مكتوب جنبه.
+
 ## 2026-12-02 — Real office address in schema + maintenance-contract FAQ
 
 بعد تأكيد صاحب الشركة (واتساب 2 ديسمبر): الشركة بتقدم عقود صيانة، وعنوان المكتب هو نفس العنوان المنشور في الموقع.
